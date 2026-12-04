@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "65019469-fc9d-4ef9-9107-2cd9bc05d6ea"
+      }
+    },
+    "android": {
+      "package": "com.ck3000.nbatwinfinder"
+    }
+  }
+}
